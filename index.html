@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06204a">
+  <title>FSV Weingartsgreuth – Fußball und Vereinsleben seit 1949</title>
+  <meta name="description" content="Willkommen beim FSV Weingartsgreuth. Hier findest du Neuigkeiten, Termine, Fußball und deine Ansprechpartner im Verein.">
+  <link rel="icon" href="assets/wappen-original.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="layout.js"></script>
+  <script defer src="termine.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body id="start">
+  <main id="inhalt">
+    <section class="hero" aria-label="Im Blickpunkt">
+      <img src="assets/team.webp" alt="Symbolbild eines Spielerkreises in den blau-weißen Trikots des FSV" fetchpriority="high">
+      <div class="wrap">
+        <div class="eyebrow">Eine Gemeinschaft seit 1949</div>
+        <h1>Dein Platz.<br>Dein Verein.</h1>
+        <p>Willkommen beim FSV Weingartsgreuth</p>
+        <div class="actions">
+          <a class="btn" href="#verein">Unser Verein <svg><use href="#arrow"/></svg></a>
+          <a class="btn outline" href="#aktuelles">Aktuelles <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="aktuelles">
+      <svg class="icons" aria-hidden="true">
+        <symbol id="calendar" viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="16" rx="2"/>
+          <path d="M7 3v4m10-4v4M3 10h18M8 14h.1m3.9 0h.1m3.9 0h.1M8 17.5h.1m3.9 0h.1"/>
+        </symbol>
+        <symbol id="newspaper" viewBox="0 0 24 24">
+          <path d="M5 21h14a2 2 0 0 0 2-2V4H7v15a2 2 0 0 1-4 0V8h4"/>
+          <path d="M10.5 8h7M10.5 12h7M10.5 16h4"/>
+        </symbol>
+      </svg>
+      <span class="news-anchor" id="meldungen"></span>
+      <span class="news-anchor" id="rueckblicke"></span>
+      <span class="news-anchor" id="mehr-beitraege"></span>
+      <div class="wrap block">
+        <div class="news-head">
+          <h2>Aktuelles</h2>
+          <label class="news-filter">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v5l-4 2v-7Z"/></svg>
+            <select id="beitragsfilter" aria-label="Beiträge filtern" aria-controls="beitraege">
+              <option value="alle">Alle Beiträge</option>
+              <option value="veranstaltung">Veranstaltungen</option>
+              <option value="meldung">Mitteilungen</option>
+            </select>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </label>
+        </div>
+        <p id="filter-status" role="status"></p>
+        <ul class="entries" id="beitraege" aria-label="Veranstaltungen und Vereinsmeldungen">
+          <li class="entry" data-type="veranstaltung">
+            <svg class="entry-icon" role="img" aria-label="Veranstaltung"><use href="#calendar"/></svg>
+            <time datetime="2027-02-20T20:00:00+01:00"><b>20</b>Feb 2027</time>
+            <div>
+              <h3>Kabarettabend mit Christoph Maul</h3>
+              <p>Kronensaal Weingartsgreuth · Einlass 19 Uhr · Beginn 20 Uhr</p>
+            </div>
+            <a class="link" href="aktuelles/kabarettabend.html">Mehr erfahren <svg><use href="#arrow"/></svg></a>
+          </li>
+          <li class="entry" data-type="meldung">
+            <svg class="entry-icon" role="img" aria-label="Vereinsmeldung"><use href="#newspaper"/></svg>
+            <time datetime="2026-12-27"><b>27</b>Dez 2026</time>
+            <div>
+              <h3>Unsere Vereinswebsite ist zurück</h3>
+              <p>Was sich geändert hat und wie wir euch auf dem Laufenden halten.</p>
+            </div>
+            <a class="link" href="aktuelles/relaunch.html">Mehr erfahren <svg><use href="#arrow"/></svg></a>
+          </li>
+        </ul>
+        <button id="mehr" class="btn" type="button" aria-controls="beitraege" aria-expanded="false">
+          <span>Mehr anzeigen</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+      </div>
+    </section>
+    <section id="verein" class="blue">
+      <div class="wrap block split">
+        <div class="crest"><img loading="lazy" src="assets/wappen-original.svg" alt="Vereinswappen des FSV Weingartsgreuth"></div>
+        <div>
+          <h2>Unser Verein</h2>
+          <p>Seit 1949 bringt der FSV Menschen aus Weingartsgreuth und der ganzen Umgebung auf und neben dem Platz zusammen. Komm zur Kerwa oder zum Sommerfest und setz dich zu uns an den Tisch. Ob du allein kommst, mit Freunden oder mit der ganzen Familie – wir freuen uns auf dich!</p>
+          <p>Du musst selbst keinen Fußball spielen, um dazuzugehören. Als Mitglied kannst du eigene Ideen einbringen, bei unseren Festen mitwirken oder uns einfach mit deinem Beitrag unterstützen. Mach so mit, wie es zu dir passt, und werde Teil des FSV!</p>
+          <a class="btn" href="mitglied-werden.html"><svg><use href="#person"/></svg>Mitglied werden</a>
+        </div>
+      </div>
+    </section>
+    <section id="sponsoren" class="wrap block" aria-labelledby="partner-titel">
+      <h2 id="partner-titel">Unsere Sponsoren</h2>
+      <ul class="partners">
+        <li>Dein Logo</li>
+        <li>Dein Logo</li>
+        <li>Dein Logo</li>
+      </ul>
+      <a class="btn" href="mailto:info.fsv-weingartsgreuth@web.de?subject=Sponsoring%20beim%20FSV%20Weingartsgreuth">Sponsor werden <svg aria-hidden="true"><use href="#mail"/></svg></a>
+    </section>
+    <section id="kontakt" aria-labelledby="kontakt-titel">
+      <div class="wrap block">
+        <h2 id="kontakt-titel">Kontakt</h2>
+        <div class="contacts">
+          <div>
+            <h3>Schreib uns</h3>
+            <a class="contact-link" href="mailto:info.fsv-weingartsgreuth@web.de"><svg aria-hidden="true"><use href="#mail"/></svg>info.fsv-weingartsgreuth@web.de</a>
+            <a class="contact-link" href="https://www.instagram.com/fsvweingartsgreuth/" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.25" fill="currentColor" stroke="none"/></svg>
+              Instagram · @fsvweingartsgreuth
+            </a>
+            <a class="contact-link" href="https://www.google.com/maps/search/?api=1&amp;query=Sportplatz+FSV+Weingartsgreuth+96193+Wachenroth" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#pin"/></svg>Sportplatz auf Google Maps</a>
+          </div>
+          <div><h3>Postanschrift</h3><address>FSV Weingartsgreuth e.V.<br>Im Orles 13<br>96193 Wachenroth</address></div>
+          <div><h3>Vorstand</h3>Maximilian Leyh-Juntez<br>Manja Großer<br>Laura Juntez und Michaela Nehr</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
